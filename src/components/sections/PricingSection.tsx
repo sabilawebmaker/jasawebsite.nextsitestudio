@@ -3,9 +3,9 @@ import { Check } from "lucide-react";
 
 const pricingPlans = [
   {
-    name: "Basic",
-    originalPrice: "Rp 899.000",
-    promoPrice: "Rp 499.000",
+    name: "NextLite",
+    originalPrice: "Rp 550.000",
+    promoPrice: "Rp 250.0000",
     popular: false,
     features: [
       "1-3 halaman",
@@ -18,9 +18,9 @@ const pricingPlans = [
     ],
   },
   {
-    name: "Standard",
-    originalPrice: "Rp 1.500.000",
-    promoPrice: "Rp 899.000",
+    name: "NextPro",
+    originalPrice: "Rp 750.000",
+    promoPrice: "Rp 550.000",
     popular: true,
     features: [
       "5-7 halaman",
@@ -34,7 +34,7 @@ const pricingPlans = [
     ],
   },
   {
-    name: "Premium",
+    name: "NextUltimate",
     originalPrice: "Harga Custom",
     promoPrice: "Konsultasi",
     popular: false,
@@ -52,7 +52,7 @@ const pricingPlans = [
 ];
 
 export function PricingSection() {
-  const whatsappNumber = "6281234567890";
+  const whatsappNumber = "6283180499179";
   const whatsappMessage = (planName: string) =>
     encodeURIComponent(
       `Halo NextSite Studio! Saya tertarik dengan paket ${planName}. Mohon informasi lebih lanjut.`

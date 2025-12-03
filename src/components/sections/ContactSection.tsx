@@ -113,7 +113,7 @@ export function ContactSection() {
                   className="w-full bg-white text-accent hover:bg-white/90"
                   onClick={() =>
                     window.open(
-                      `https://wa.me/6281234567890?text=${encodeURIComponent(
+                      `https://wa.me/6283180499179?text=${encodeURIComponent(
                         "Halo NextSite Studio! Saya ingin konsultasi tentang pembuatan website."
                       )}`,
                       "_blank"
